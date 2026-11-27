@@ -8,7 +8,7 @@
             <header class="site-header">
                 <div class="header-content">
                     <a href="/" class="logo">
-                        <img src="/_ui/logo.png" width="48" height="48">
+                        <img src="/ui/logo.png" width="48" height="48">
                         Каталог медиапродукции Смешариков
                     </a>
 
