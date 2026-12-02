@@ -29,7 +29,7 @@
             <footer class="site-footer">
                 <div class="footer-content">
                     <div class="footer-info">
-                        &copy; 2026 SmeshMedia. Hosted by Neocities
+                        &copy; 2026 SmeshMedia
                     </div>
                 </div>
             </footer>
